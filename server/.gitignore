@@ -1,0 +1,4 @@
+# Cloudflare Wrangler のローカル状態・ローカルシークレット
+.wrangler/
+.dev.vars
+node_modules/
