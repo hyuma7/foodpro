@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "FoodPro",
+    "slug": "foodpro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "scheme": "foodpro",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.hyuma.foodpro",
+      "infoPlist": {
+        "NSCameraUsageDescription": "料理の写真を撮影してカロリー・栄養を推定するためにカメラを使用します。",
+        "NSPhotoLibraryUsageDescription": "保存した食事の写真を表示・編集するために写真ライブラリを使用します。"
+      }
+    },
+    "android": {
+      "package": "com.hyuma.foodpro",
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "料理の写真を撮影してカロリー・栄養を推定するためにカメラを使用します。",
+          "recordAudioAndroid": false
+        }
+      ],
+      "expo-sqlite"
+    ]
+  }
+}
